@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "125797208013",
+    "project_id": "alma-explorer-project",
+    "storage_bucket": "alma-explorer-project.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:125797208013:android:ed16c77ab29a7a1f42be84",
+        "android_client_info": {
+          "package_name": "cl.uniacc.almaexplorer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAwPo3Uw3b3GYY8T-eAjY8R8-Ld5XkZ9Co"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
